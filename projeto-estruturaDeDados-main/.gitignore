@@ -1,0 +1,6 @@
+# Ignorar diretórios __pycache__ e arquivos .pyc
+__pycache__/
+*.pyc
+
+# Ignorar diretóro
+# database/

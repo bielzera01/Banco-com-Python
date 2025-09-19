@@ -1,0 +1,19 @@
+1 - WARNING - 26/11/2024 12:08:06 - Cliente com CPF 90996916024 não encontrado.
+2 - INFO - 26/11/2024 12:08:06 - Cliente Rômulo cadastrado com sucesso.
+3 - INFO - 26/11/2024 12:09:13 - Cliente com CPF 90996916024 atualizado com sucesso.
+4 - WARNING - 26/11/2024 12:09:37 - Cliente com CPF 909969106024 não encontrado.
+5 - INFO - 26/11/2024 12:09:52 - Cliente com CPF 90996916024 encontrado.
+6 - INFO - 26/11/2024 12:10:17 - Cliente com CPF 90996916024 removido com sucesso.
+7 - WARNING - 26/11/2024 12:10:49 - Cliente com CPF 90996916024 não encontrado.
+8 - INFO - 26/11/2024 12:10:49 - Cliente Vitor  cadastrado com sucesso.
+9 - WARNING - 26/11/2024 12:11:30 - Cliente com CPF 27398769040 não encontrado.
+10 - INFO - 26/11/2024 12:11:30 - Cliente Chris cadastrado com sucesso.
+11 - WARNING - 26/11/2024 12:12:36 - Banco com código 5555 não encontrado.
+12 - WARNING - 26/11/2024 12:12:36 - Banco com código 5555 não encontrado.
+13 - INFO - 26/11/2024 12:12:36 - Banco Santander-2 cadastrado com sucesso.
+14 - WARNING - 26/11/2024 12:13:36 - Agência com código 686 não encontrada.
+15 - INFO - 26/11/2024 12:13:36 - Agência Santander-Sorocaba cadastrada com sucesso.
+16 - INFO - 26/11/2024 12:14:14 - Cliente com CPF 27398769040 encontrado.
+17 - INFO - 26/11/2024 12:14:33 - Cliente com CPF 27398769040 encontrado.
+18 - INFO - 26/11/2024 12:16:12 - Cliente com CPF 27398769040 encontrado.
+19 - INFO - 26/11/2024 12:17:55 - Cliente com CPF 27398769040 encontrado.

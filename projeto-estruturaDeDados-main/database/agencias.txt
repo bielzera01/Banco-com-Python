@@ -1,0 +1,11 @@
+1 - Agência Central - 1234 - Banco Alpha - São Paulo
+2 - Agência Sul - 5678 - Banco Beta - Rio de Janeiro
+3 - Agência Norte - 9012 - Banco Gamma - Salvador
+4 - Agência Leste - 3456 - Banco Delta - Curitiba
+5 - Agência Oeste - 7890 - Banco Épsilon - Porto Alegre
+6 - Agência Centro-Sul - 1122 - Banco Zeta - Belo Horizonte
+7 - Agência Nordeste - 3344 - Banco Ômega - Recife
+8 - Agência Sudeste - 5566 - Banco Sigma - Vitória
+9 - Agência Noroeste - 7788 - Banco Teta - Manaus
+10 - Agência Fronteira - 9900 - Banco Lambda - Foz do Iguaçu
+11 - Santander-Sorocaba - 686 - Santander-2 - None - Sorocaba
